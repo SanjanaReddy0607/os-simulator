@@ -1,0 +1,28 @@
+[Settings]
+# Global Simulation Settings
+
+[Processes]
+# PID Arrival Burst Priority
+1 0 10 1
+2 1 4 1
+3 2 2 1
+4 3 1 1
+5 4 3 1
+
+[Memory]
+# Number of frames
+Frames: 3
+# Page Reference String
+Refs: 1 2 3 4 1 2 5 1 2 3 4 5
+
+[Deadlock]
+# Resources: A B C
+Resources: 3
+Available: 3 3 2
+# PID Allocation(A B C) Max(A B C)
+Processes: 5
+0 0 1 0 7 5 3
+1 2 0 0 3 2 2
+2 3 0 2 9 0 2
+3 2 1 1 2 2 2
+4 0 0 2 4 3 3
